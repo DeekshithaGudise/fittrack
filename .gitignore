@@ -1,0 +1,22 @@
+# Repository-wide ignore configurations
+.DS_Store
+*.log
+
+# Flutter specific ignores
+**/fittrack_flutter/.dart_tool/
+**/fittrack_flutter/.flutter-plugins
+**/fittrack_flutter/.flutter-plugins-dependencies
+**/fittrack_flutter/build/
+**/fittrack_flutter/.idea/
+
+# Serverpod / Dart server specific ignores
+**/fittrack_server/.dart_tool/
+**/fittrack_server/.packages
+**/fittrack_server/pubspec.lock
+
+# Web and browser compilation artifacts
+.pub-cache/
+.pub/
+
+# Sensitive local configurations (API keys, App Passwords, etc.)
+**/config/local.yaml

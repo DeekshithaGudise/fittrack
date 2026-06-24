@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "fittrack_flutter",
+            "cwd": "${workspaceFolder}/fittrack_flutter",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart"
+        },
+        {
+            "name": "fittrack_server",
+            "cwd": "${workspaceFolder}/fittrack_server",
+            "request": "launch",
+            "type": "dart",
+            "preLaunchTask": "docker_compose_up",
+            "program": "bin/main.dart",
+            "env": {
+                "SERVERPOD_PASSWORD_database": "ufaQz4h7OIMY8e_T6hUjNmBM9qtHr_UE"
+            },
+            "args": [
+                "--apply-migrations"
+            ]
+        }
+    ],
+    "compounds": [
+        {
+            "name": "fittrack (full stack)",
+            "configurations": [
+                "fittrack_server",
+                "fittrack_flutter"
+            ],
+            "presentation": {
+                "order": 1
+            }
+        }
+    ]
+}

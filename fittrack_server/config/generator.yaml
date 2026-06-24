@@ -1,0 +1,4 @@
+name: fittrack
+type: server
+client_package_path: ../fittrack_client
+server_test_tools_path: test/integration/test_tools

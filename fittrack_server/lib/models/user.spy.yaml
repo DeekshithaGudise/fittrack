@@ -1,0 +1,14 @@
+class: User
+table: user
+fields:
+  name: String
+  email: String
+  phone: String
+  passwordHash: String
+  emailVerified: bool
+  phoneVerified: bool
+  emailOtpHash: String?
+  phoneOtpHash: String?
+  otpExpiry: DateTime?
+  pendingEmail: String?
+  pendingPhone: String?

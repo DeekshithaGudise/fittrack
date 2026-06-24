@@ -1,0 +1,18 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+auth:
+  - registerUser:
+  - verifyOtp:
+  - requestEmailChange:
+  - routePhoneMessage:
+greeting:
+  - hello:
